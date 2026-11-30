@@ -1,0 +1,134 @@
+{
+ "table1": {
+  "feasible_equal": 622,
+  "feasible_lower": 123,
+  "infeasible_equal": 63,
+  "infeasible_lower": 332,
+  "reported_higher": 0
+ },
+ "step1": {
+  "infeasible": 395,
+  "defects": {
+   "no_quantity_allocation": 387,
+   "too_many_routes": 10,
+   "too_few_routes": 0,
+   "customer_unserved": 2,
+   "repeated_visit": 0,
+   "zero_quantity_only": 2,
+   "zero_quantity_only_but_continuous_positive_ok": 0
+  },
+  "instances_with_infeasible": 22,
+  "instances_all_infeasible": [
+   "200_10_3",
+   "50_5_3"
+  ],
+  "inconsistent": 455,
+  "inconsistent_gap_mean_pct": 10.80052956254341,
+  "inconsistent_gap_max_pct": 62.673403897063416,
+  "instances_zero_variability": 18
+ },
+ "step2": {
+  "runs": 1140,
+  "seeds": 30,
+  "consistent": 1140,
+  "feasible": 1003,
+  "infeasible_by_instance": {
+   "100_10_1": 28,
+   "100_10_1b": 1,
+   "200_10_1b": 6,
+   "200_10_2b": 4,
+   "200_10_3": 29,
+   "200_10_3b": 24,
+   "Christofides69-100x10": 17,
+   "Gaskell67-21x5": 14,
+   "Gaskell67-29x5": 10,
+   "Gaskell67-32x5": 4
+  },
+  "infeasible_too_many_routes": 16,
+  "infeasible_unserved": 2,
+  "infeasible_no_allocation": 121
+ },
+ "unsupported_reported_best": [
+  "100-10-1",
+  "200-10-1b",
+  "200-10-3",
+  "Christofides69-100x10",
+  "Gaskell67-21x5"
+ ],
+ "instances_with_reference": 38,
+ "reference_sources": {
+  "R": 19,
+  "P": 14,
+  "M": 5
+ },
+ "flex": {
+  "improved": 33,
+  "compared": 38,
+  "delta_mean": 10.504750588621276,
+  "delta_mean_improved": 12.361860794142661,
+  "delta_max": 67.35902740536062,
+  "delta_max_instance": "200-10-3",
+  "delta_median": 1.8675135301604189,
+  "not_improved": {
+   "20-5-1": -0.26,
+   "20-5-1b": -0.18,
+   "20-5-2": -0.88,
+   "20-5-2b": -0.75,
+   "Gaskell67-21x5": -6.69
+  },
+  "large_gap_instances": [
+   "100-10-1",
+   "100-10-1b",
+   "200-10-1",
+   "200-10-1b",
+   "200-10-3",
+   "200-10-3b"
+  ],
+  "large_gap_reference_open_depots": [
+   2,
+   3
+  ],
+  "large_gap_reference_opening_share_min_pct": 96.04978457686573,
+  "large_gap_flex_open_depots": [
+   1
+  ],
+  "delta_mean_other_instances": 1.7953458812844296,
+  "other_instances": 32,
+  "cv_mean": 0.7931581848680581,
+  "cv_max_100_200_sets": 0.2397856474291412,
+  "cv_by_instance_ge_100_customers_above_025": {
+   "Christofides69-100x10": 2.1
+  },
+  "flex_mean_seconds_by_set": {
+   "100 customers": 72.0,
+   "20 customers": 0.4,
+   "200 customers": 648.5,
+   "50 customers": 30.1,
+   "classical": 18.1
+  },
+  "original_mean_seconds_by_set": {
+   "100 customers": 1.9,
+   "20 customers": 0.0,
+   "200 customers": 14.0,
+   "50 customers": 0.3,
+   "classical": 1.4
+  },
+  "construction": {
+   "better_than_reference": 22,
+   "large_gap_mean_delta_construction": 56.74506444097752,
+   "large_gap_mean_delta_ils": 56.954909027751135
+  }
+ },
+ "step5": {
+  "construction_runs": 190,
+  "construction_invalid": 0,
+  "construction_mean_seconds_by_instance_max": 1.7742892065999967,
+  "construction_mean_seconds_200_customers": 1.4040831498333262,
+  "perturbation_instances": 32,
+  "strength_above_1": 0,
+  "unchanged_pct_min": 0.0,
+  "unchanged_pct_max": 96.0,
+  "unchanged_pct_overall": 75.6875,
+  "exchange_pct_overall": 16.875
+ }
+}

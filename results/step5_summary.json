@@ -1,0 +1,12 @@
+{
+ "construction_runs": 190,
+ "construction_invalid": 0,
+ "construction_mean_seconds_by_instance_max": 1.7742892065999967,
+ "construction_mean_seconds_200_customers": 1.4040831498333262,
+ "perturbation_instances": 32,
+ "strength_above_1": 0,
+ "unchanged_pct_min": 0.0,
+ "unchanged_pct_max": 96.0,
+ "unchanged_pct_overall": 75.6875,
+ "exchange_pct_overall": 16.875
+}

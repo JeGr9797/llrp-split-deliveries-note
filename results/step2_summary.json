@@ -1,0 +1,21 @@
+{
+ "runs": 1140,
+ "seeds": 30,
+ "consistent": 1140,
+ "feasible": 1003,
+ "infeasible_by_instance": {
+  "100_10_1": 28,
+  "100_10_1b": 1,
+  "200_10_1b": 6,
+  "200_10_2b": 4,
+  "200_10_3": 29,
+  "200_10_3b": 24,
+  "Christofides69-100x10": 17,
+  "Gaskell67-21x5": 14,
+  "Gaskell67-29x5": 10,
+  "Gaskell67-32x5": 4
+ },
+ "infeasible_too_many_routes": 16,
+ "infeasible_unserved": 2,
+ "infeasible_no_allocation": 121
+}

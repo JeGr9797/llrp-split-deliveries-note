@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these reference values, solutions or code, please cite the note."
+title: "Code and data for: A note on the reported solutions for the latency location routing problem with split deliveries"
+authors:
+  - family-names: "Gómez-Rocha"
+    given-names: "José Emmanuel"
+    affiliation: "Tecnológico de Monterrey"
+  - family-names: "Salazar-Treviño"
+    given-names: "Eduardo"
+    affiliation: "AMPL Optimization Inc."
+license: MIT
+repository-code: "https://github.com/TODO/llrp-split-deliveries-note"
+preferred-citation:
+  type: article
+  title: "A note on the reported solutions for the latency location routing problem with split deliveries"
+  authors:
+    - family-names: "Gómez-Rocha"
+      given-names: "José Emmanuel"
+    - family-names: "Salazar-Treviño"
+      given-names: "Eduardo"
+  journal: "Operations Research Letters"
+  year: 2027
+  notes: "Submitted. Update with volume, pages and DOI on acceptance."

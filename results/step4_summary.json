@@ -1,0 +1,10 @@
+{
+ "runs": 1140,
+ "runs_with_errors": 0,
+ "max_abs_cost_difference": 1.4551915228366852e-11,
+ "seeds": [
+  2026,
+  2055
+ ],
+ "missing_instances": []
+}
